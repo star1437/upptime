@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.google.com.ico",
     "slug": "google",
     "status": "up",
-    "uptime": "99.63%",
+    "uptime": "99.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 122,
-    "timeDay": 58,
-    "timeWeek": 71,
-    "timeMonth": 100,
-    "timeYear": 113,
+    "timeDay": 124,
+    "timeWeek": 81,
+    "timeMonth": 101,
+    "timeYear": 114,
     "dailyMinutesDown": {
       "2026-02-24": 63,
       "2026-08-13": 70,
@@ -33,10 +33,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 179,
-    "timeDay": 40,
-    "timeWeek": 113,
-    "timeMonth": 167,
-    "timeYear": 177,
+    "timeDay": 212,
+    "timeWeek": 139,
+    "timeMonth": 173,
+    "timeYear": 175,
     "dailyMinutesDown": {
       "2026-03-01": 27
     }
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 286,
-    "timeDay": 305,
-    "timeWeek": 257,
-    "timeMonth": 257,
-    "timeYear": 280,
+    "time": 285,
+    "timeDay": 297,
+    "timeWeek": 256,
+    "timeMonth": 265,
+    "timeYear": 279,
     "dailyMinutesDown": {}
   },
   {
@@ -76,7 +76,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 753,
+      "2026-12-12": 762,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -439,8 +440,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   }
 ]
