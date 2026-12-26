@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 123,
-    "timeDay": 88,
-    "timeWeek": 94,
-    "timeMonth": 93,
+    "time": 122,
+    "timeDay": 120,
+    "timeWeek": 91,
+    "timeMonth": 95,
     "timeYear": 112,
     "dailyMinutesDown": {
       "2026-02-24": 63,
@@ -33,8 +33,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 179,
-    "timeDay": 192,
-    "timeWeek": 115,
+    "timeDay": 229,
+    "timeWeek": 118,
     "timeMonth": 172,
     "timeYear": 174,
     "dailyMinutesDown": {
@@ -53,10 +53,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 282,
-    "timeDay": 103,
-    "timeWeek": 226,
-    "timeMonth": 232,
-    "timeYear": 278,
+    "timeDay": 186,
+    "timeWeek": 212,
+    "timeMonth": 235,
+    "timeYear": 279,
     "dailyMinutesDown": {}
   },
   {
@@ -76,7 +76,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 220,
+      "2026-12-26": 218,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -439,8 +440,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   }
 ]
